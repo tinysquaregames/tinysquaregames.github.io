@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<rect width="100" height="100" rx="22" fill="#FFB938"/>
+<rect x="18.36" y="22.24" width="16.69" height="16.69" rx="3.67" fill="#5B4FE0"/>
+<rect x="31.17" y="22.24" width="10.48" height="16.69" fill="#5B4FE0"/>
+<rect x="18.36" y="35.05" width="16.69" height="10.48" fill="#5B4FE0"/>
+<rect x="37.77" y="22.24" width="16.69" height="16.69" rx="3.67" fill="#5B4FE0"/>
+<rect x="18.36" y="41.65" width="16.69" height="16.69" rx="3.67" fill="#5B4FE0"/>
+<rect x="37.77" y="41.65" width="16.69" height="16.69" rx="3.67" fill="#FF6B57"/>
+<rect x="50.58" y="41.65" width="10.48" height="16.69" fill="#FF6B57"/>
+<rect x="57.18" y="41.65" width="16.69" height="16.69" rx="3.67" fill="#FF6B57"/>
+<rect x="18.36" y="61.06" width="16.69" height="16.69" rx="3.67" fill="#22C3A6"/>
+<rect x="57.18" y="61.06" width="16.69" height="16.69" rx="3.67" fill="#5B4FE0"/>
+<rect x="77.18" y="41.26" width="4.66" height="17.47" rx="2.33" fill="#FF6B57"/>
+</svg>
